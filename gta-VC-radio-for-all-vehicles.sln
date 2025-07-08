@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio 15
 VisualStudioVersion = 15.0.28307.1267
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "gta-iii-radio-for-all-vehicles", "gta-iii-radio-for-all-vehicles\gta-iii-radio-for-all-vehicles.vcxproj", "{2678E253-3547-4536-85AC-16B5C5E639F6}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "gta-vc-radio-for-all-vehicles", "gta-iii-radio-for-all-vehicles\gta-iii-radio-for-all-vehicles.vcxproj", "{2678E253-3547-4536-85AC-16B5C5E639F6}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
