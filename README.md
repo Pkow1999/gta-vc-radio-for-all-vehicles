@@ -12,4 +12,4 @@ This code has been tested with the following English versions of the game: 1.0, 
 
 ## Thanks
 
-Thanks [florczakraf](https://github.com/florczakraf) for the original source code.
+Thanks to [florczakraf](https://github.com/florczakraf) for the original source code.
